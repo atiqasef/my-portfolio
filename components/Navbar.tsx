@@ -131,14 +131,16 @@ export default function Navbar() {
         </ul>
 
         <a
-          href="#contact"
+          href={siteConfig.booking}
+          target="_blank"
+          rel="noreferrer"
           className={`hidden md:inline-flex font-mono text-xs px-4 py-2 border transition-all tracking-[0.08em] ${
             overDark
               ? "text-ondark border-ondark/30 hover:bg-ondark hover:text-hero"
               : "text-ink border-border2 hover:border-accent-dark hover:text-accent-dark"
           }`}
         >
-          Contact
+          Book a call
         </a>
 
         <button

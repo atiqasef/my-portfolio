@@ -40,7 +40,7 @@ export default function About() {
                   <p className="text-ink-muted text-[1.05rem] leading-[1.85] font-light">
                     {para
                       .split(
-                        /(Atiq Asef|Dhaka, Bangladesh|English Literature|JavaScript ecosystem)/g
+                        /(Atiq Asef|Dhaka, Bangladesh|English Literature|WooCommerce plugins)/g
                       )
                       .map((part, idx) => {
                         if (
@@ -55,7 +55,7 @@ export default function About() {
                         }
                         if (
                           part === "Dhaka, Bangladesh" ||
-                          part === "JavaScript ecosystem"
+                          part === "WooCommerce plugins"
                         ) {
                           return (
                             <span key={idx} className="text-accent-dark">

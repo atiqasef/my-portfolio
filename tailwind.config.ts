@@ -23,7 +23,7 @@ const config: Config = {
         ink: {
           DEFAULT: "#141413",
           muted: "#5C5A55",
-          faint: "#8A877F",
+          faint: "#6F6C65",
         },
         ondark: {
           DEFAULT: "#F3F0EA",
@@ -39,7 +39,7 @@ const config: Config = {
         text: {
           DEFAULT: "#141413",
           muted: "#5C5A55",
-          faint: "#8A877F",
+          faint: "#6F6C65",
         },
       },
       spacing: {

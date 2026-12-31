@@ -10,12 +10,15 @@ export const siteConfig = {
   booking: "https://cal.com/atiq-dev",
   linkedin: "https://www.linkedin.com/in/atiqasef",
   github: "https://github.com/atiqasef",
+  fiverr: "https://www.fiverr.com/atiqasef",
   cv: "/Atiq-Asef-CV.pdf",
   tagline: "Building fast, scalable, and beautiful web applications.",
+  intro:
+    "I build full-stack apps with Next.js and TypeScript, and custom shipping and payment plugins for WooCommerce stores.",
   bio: [
-    "I'm Atiq Asef, a Full Stack Web Developer based in Dhaka, Bangladesh, focused on building products that are fast, functional, and beautifully designed.",
-    "My journey into tech is a little unconventional. I studied English Literature — which gave me a deep appreciation for storytelling, clarity, and communication. I carried those skills into coding, where I now tell stories through interfaces and systems.",
-    "I specialize in the JavaScript ecosystem — React, Next.js, Node.js — and love working on projects that have real impact for real users.",
+    "I'm Atiq Asef, a full-stack developer in Dhaka, Bangladesh. I freelance full-time, mostly for store owners and small businesses abroad.",
+    "I studied English Literature and taught myself to code. The degree still helps: I write clear messages, ask questions early, and tell you if something will take longer than planned.",
+    "I started with WooCommerce plugins and shipping integrations. These days I also build complete web apps, from the database to the interface, with Next.js, TypeScript and Node.js.",
   ],
 };
 
@@ -23,17 +26,17 @@ export const journey = [
   {
     year: "2017 — 2022",
     title: "English Literature, National University",
-    desc: "Studied language, storytelling, and human communication. Built a foundation for clear thinking and empathetic design.",
+    desc: "Honours degree in English.",
   },
   {
     year: "2022",
-    title: "Discovered Web Development",
-    desc: "Started self-teaching HTML, CSS, JavaScript. Fell in love with the craft of building things on the web.",
+    title: "Started learning web development",
+    desc: "Taught myself HTML, CSS and JavaScript.",
   },
   {
     year: "2023",
-    title: "First Freelance Projects",
-    desc: "Started freelancing on Fiverr, specializing in WooCommerce shipping integrations with UPS, FedEx, and custom carrier APIs for e-commerce clients.",
+    title: "First freelance projects",
+    desc: "Started on Fiverr with WooCommerce shipping integrations for UPS, FedEx and other carrier APIs.",
   },
   {
     year: "2024 — 2026",
@@ -46,11 +49,11 @@ export const journey = [
 export const skillGroups = [
   {
     label: "Frontend",
-    items: ["Next.js", "React", "TypeScript", "Tailwind CSS"],
+    items: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Vitest"],
   },
   {
     label: "Backend",
-    items: ["Node.js", "Prisma", "MongoDB", "REST APIs"],
+    items: ["Node.js", "MongoDB", "PostgreSQL", "Prisma", "Drizzle", "REST APIs"],
   },
   {
     label: "Commerce & integrations",
@@ -58,8 +61,8 @@ export const skillGroups = [
       "WordPress",
       "WooCommerce",
       "PHP",
-      "payment gateways",
-      "shipping APIs (DHL, UPS, USPS, Shippo)",
+      "Payment gateways",
+      "Shipping APIs (DHL, UPS, USPS, Shippo)",
     ],
   },
 ];
@@ -94,15 +97,17 @@ export const projects = [
   },
   {
     title: "RentNest",
-    description: "Property rental marketplace for browsing and listing rentals. Built together with Ikhtiaj Arif.",
+    description:
+      "Rental marketplace for Bangladesh with separate dashboards for tenants, landlords and admins. Built together with Ikhtiaj Arif.",
     stack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Stripe"],
     image: "/projects/rentnest-preview.jpg",
     live: "https://rent-nest-client-flame.vercel.app",
+    github: "https://github.com/atiqasef/rent-nest-client",
   },
   {
     title: "ClientHunts",
     description:
-      "Lead-discovery tool that finds potential clients using Google Places and web search.",
+      "A tool I built for my own freelancing. It searches Google Places and the web for businesses that may need a developer.",
     // TODO: Add tech stack once confirmed (ClientHunts repo not publicly readable).
     stack: [] as string[],
     image: "/projects/clienthunts-preview.jpg",
@@ -113,19 +118,23 @@ export const projects = [
 
 export const services = [
   {
-    title: "Full Stack Development",
-    desc: "End-to-end web application development — from frontend UI to backend APIs, databases, and deployment. Built with modern tech that scales.",
+    title: "Full-stack web apps",
+    desc: "Dashboards, admin panels, booking and billing tools. I handle the database, API, interface and deployment with Next.js and TypeScript.",
   },
   {
-    title: "React / Next.js Apps",
-    desc: "Performant, SEO-optimized React and Next.js applications with server components, SSR, ISR, and clean architecture.",
+    title: "WooCommerce plugins",
+    desc: "Custom plugins, checkout and cart changes, and fixes for stores that have outgrown off-the-shelf extensions.",
   },
   {
-    title: "API & Backend Development",
-    desc: "RESTful APIs using Node.js and Express. Secure authentication, database design, and third-party integrations.",
+    title: "Shipping integrations",
+    desc: "Live rates, labels and tracking from DHL, UPS, USPS or Shippo inside your store.",
   },
   {
-    title: "Payment Integration",
-    desc: "Seamless payment gateway integration with Stripe, SSLCommerz, and other providers. Subscriptions, one-time payments, and refunds.",
+    title: "Payments",
+    desc: "Stripe, PayPal, SSLCommerz and other gateways: new integrations, and repairs when checkout stops working.",
+  },
+  {
+    title: "Fixing existing apps",
+    desc: "Bugs, failed deployments and half-finished React or Next.js projects, including ones built with AI tools.",
   },
 ];

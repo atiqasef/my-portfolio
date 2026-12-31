@@ -43,11 +43,18 @@ export default function Hero() {
 
           <motion.h1
             variants={item}
-            className="font-display font-light text-[clamp(2.4rem,6.5vw,4.75rem)] leading-[1.08] tracking-tight text-ondark mb-8 max-w-4xl"
+            className="font-display font-light text-[clamp(2.4rem,6.5vw,4.75rem)] leading-[1.08] tracking-tight text-ondark mb-6 max-w-4xl"
           >
             Building fast, scalable, and{" "}
             <AccentWord onDark>beautiful</AccentWord> web applications.
           </motion.h1>
+
+          <motion.p
+            variants={item}
+            className="text-ondark-muted text-base md:text-lg leading-relaxed font-light mb-10 max-w-xl"
+          >
+            {siteConfig.intro}
+          </motion.p>
 
           <motion.div
             variants={item}

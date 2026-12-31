@@ -85,7 +85,7 @@ Or connect the GitHub repo at vercel.com for auto-deploy. Canonical site URL: `h
 
 | Tool | Version |
 |---|---|
-| Next.js | 14.2.5 |
+| Next.js | 14.2 |
 | React | 18 |
 | TypeScript | 5 |
 | Tailwind CSS | 3.4 |

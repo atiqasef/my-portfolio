@@ -14,9 +14,10 @@ import FadeUp from "./FadeUp";
 import AccentWord from "./AccentWord";
 import {
   IconMail,
-  IconGlobe,
   IconCalendar,
-  IconPin,
+  IconBriefcase,
+  IconUser,
+  IconGit,
 } from "./Icons";
 
 const contactItems = [
@@ -27,22 +28,28 @@ const contactItems = [
     href: `mailto:${siteConfig.email}`,
   },
   {
-    icon: IconGlobe,
-    label: "WEBSITE",
-    value: siteConfig.website,
-    href: siteConfig.website,
-  },
-  {
     icon: IconCalendar,
     label: "BOOK A CALL",
-    value: "https://cal.com/atiq-dev",
+    value: "cal.com/atiq-dev",
     href: siteConfig.booking,
   },
   {
-    icon: IconPin,
-    label: "LOCATION",
-    value: siteConfig.location,
-    href: "#",
+    icon: IconBriefcase,
+    label: "FIVERR",
+    value: "fiverr.com/atiqasef",
+    href: siteConfig.fiverr,
+  },
+  {
+    icon: IconUser,
+    label: "LINKEDIN",
+    value: "linkedin.com/in/atiqasef",
+    href: siteConfig.linkedin,
+  },
+  {
+    icon: IconGit,
+    label: "GITHUB",
+    value: "github.com/atiqasef",
+    href: siteConfig.github,
   },
 ];
 
@@ -110,7 +117,7 @@ export default function Contact() {
             Have a <AccentWord onDark>project</AccentWord> in mind?
           </h2>
           <p className="text-ondark-muted text-base leading-relaxed font-light mb-14 max-w-md">
-            Book a call or drop me an email — I usually respond within 24 hours.
+            Book a call or send me an email. I usually reply within 24 hours.
           </p>
         </FadeUp>
 
@@ -180,10 +187,15 @@ export default function Contact() {
                 },
               ].map((field) => (
                 <div key={field.name} className="flex flex-col gap-2">
-                  <label className="font-mono text-xs text-ondark-muted tracking-[0.08em]">
+                  <label
+                    htmlFor={`contact-${field.name}`}
+                    className="font-mono text-xs text-ondark-muted tracking-[0.08em]"
+                  >
                     {field.label}
                   </label>
                   <input
+                    id={`contact-${field.name}`}
+                    autoComplete={field.name === "subject" ? "off" : field.name}
                     type={field.type}
                     name={field.name}
                     value={form[field.name as keyof typeof form]}
@@ -196,10 +208,14 @@ export default function Contact() {
               ))}
 
               <div className="flex flex-col gap-2">
-                <label className="font-mono text-xs text-ondark-muted tracking-[0.08em]">
+                <label
+                  htmlFor="contact-message"
+                  className="font-mono text-xs text-ondark-muted tracking-[0.08em]"
+                >
                   MESSAGE
                 </label>
                 <textarea
+                  id="contact-message"
                   name="message"
                   value={form.message}
                   onChange={handleChange}
@@ -236,7 +252,7 @@ export default function Contact() {
 
               {status === "success" && (
                 <p className="text-accent-soft font-mono text-xs text-center" role="status">
-                  Thanks — I&apos;ll get back to you soon.
+                  Thanks. I&apos;ll get back to you soon.
                 </p>
               )}
 

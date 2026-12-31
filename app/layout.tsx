@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: `${siteConfig.name} — ${siteConfig.title}`,
   description:
-    "Atiq Asef is a Full Stack Web Developer building modern, fast, and scalable web applications from Dhaka, Bangladesh.",
+    "Full-stack developer in Dhaka, Bangladesh. Next.js and TypeScript web apps, plus custom WooCommerce plugins, shipping and payment integrations.",
   keywords: [
     "Full Stack Developer",
     "Next.js Developer",
@@ -39,6 +39,7 @@ export const metadata: Metadata = {
     "Web Developer Bangladesh",
     "Atiq Asef",
     "Freelance Web Developer Dhaka",
+    "WooCommerce Developer",
   ],
   authors: [{ name: siteConfig.name, url: SITE_URL }],
   creator: siteConfig.name,
@@ -51,7 +52,7 @@ export const metadata: Metadata = {
     url: SITE_URL,
     title: `${siteConfig.name} — ${siteConfig.title}`,
     description:
-      "Building modern, fast, and scalable web applications from Dhaka, Bangladesh.",
+      "Next.js and TypeScript web apps, custom WooCommerce plugins, shipping and payment integrations.",
     siteName: `${siteConfig.name} Portfolio`,
     images: [
       {
@@ -65,7 +66,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: `${siteConfig.name} — ${siteConfig.title}`,
-    description: "Building modern web applications from Dhaka, Bangladesh.",
+    description: "Next.js web apps, WooCommerce plugins, shipping and payment integrations.",
     images: ["/og-image.png"],
   },
   robots: {

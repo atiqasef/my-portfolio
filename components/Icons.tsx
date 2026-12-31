@@ -197,6 +197,24 @@ export function IconPin({ className, size = 20 }: IconProps) {
   );
 }
 
+export function IconBriefcase({ className, size = 20 }: IconProps) {
+  return (
+    <svg {...defaults} width={size} height={size} viewBox="0 0 24 24" className={className} aria-hidden>
+      <rect x="3" y="7.5" width="18" height="12" rx="2" />
+      <path d="M9 7.5V6a1.5 1.5 0 0 1 1.5-1.5h3A1.5 1.5 0 0 1 15 6v1.5M3 12.5h18" strokeLinecap="round" />
+    </svg>
+  );
+}
+
+export function IconUser({ className, size = 20 }: IconProps) {
+  return (
+    <svg {...defaults} width={size} height={size} viewBox="0 0 24 24" className={className} aria-hidden>
+      <circle cx="12" cy="8" r="3.5" />
+      <path d="M5 20c.6-3.8 3.4-6 7-6s6.4 2.2 7 6" strokeLinecap="round" />
+    </svg>
+  );
+}
+
 const skillMap: Record<string, (p: IconProps) => ReactElement> = {
   html: IconHtml,
   css: IconCss,
