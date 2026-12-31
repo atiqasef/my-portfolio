@@ -38,7 +38,7 @@ export const journey = [
   {
     year: "2024 — 2026",
     title: "Full-stack work and full-time freelancing",
-    desc: "Kept building custom WooCommerce plugins, shipping integrations (DHL, UPS, USPS, Shippo) and payment fixes for clients abroad. Moved into full-stack work with Next.js, TypeScript and Node.js, built Billr, RentNest and ClientHunts, and started freelancing full-time in May 2026.",
+    desc: "Kept building custom WooCommerce plugins, shipping integrations (DHL, UPS, USPS, Shippo) and payment fixes for clients abroad. Moved into full-stack work with Next.js, TypeScript and Node.js, built SYLQEN, Ledger, Billr, RentNest and ClientHunts, and started freelancing full-time in May 2026.",
   },
 ];
 
@@ -66,10 +66,28 @@ export const skillGroups = [
 
 export const projects = [
   {
+    title: "SYLQEN",
+    description:
+      "Multi-tenant business platform for customers, projects, invoices and payments. Each workspace's data is isolated on the server, with owner, member and viewer roles and a read-only demo.",
+    stack: ["Next.js", "TypeScript", "MongoDB", "Better Auth", "Tailwind CSS", "Vitest"],
+    image: "/projects/sylqen-preview.png",
+    live: "https://sylqen.vercel.app",
+    github: "https://github.com/atiqasef/SYLQEN",
+  },
+  {
+    title: "Ledger",
+    description:
+      "Billing dashboard that turns orders into invoices and tracks what is still owed. Includes invoice PDFs, a customer portal, Stripe Checkout and reports.",
+    stack: ["Next.js", "TypeScript", "MongoDB", "Better Auth", "Stripe", "Tailwind CSS"],
+    image: "/projects/ledger-preview.png",
+    live: "https://business-dashboard-atiq.vercel.app",
+    github: "https://github.com/atiqasef/business-dashboard",
+  },
+  {
     title: "Billr",
     description:
-      "AI-powered invoicing SaaS. Generate professional invoices instantly, manage clients, track payments, and export PDFs — built for freelancers.",
-    stack: ["Next.js", "TypeScript", "Prisma", "MongoDB", "Tailwind CSS"],
+      "Invoicing app for Bangladeshi freelancers. Bill clients abroad, add a Mushak-6.3 VAT challan, and export the invoice as a PDF.",
+    stack: ["Next.js", "TypeScript", "Neon Postgres", "Drizzle", "Better Auth"],
     image: "/projects/billr-preview.png",
     live: "https://billr-woad.vercel.app",
     github: "https://github.com/atiqasef/billr",
@@ -78,9 +96,8 @@ export const projects = [
     title: "RentNest",
     description: "Property rental marketplace for browsing and listing rentals.",
     stack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Stripe"],
-    image: "/projects/rentnest-preview.png",
+    image: "/projects/rentnest-preview.jpg",
     live: "https://rent-nest-client-flame.vercel.app",
-    // No public repo — hide GitHub in UI.
   },
   {
     title: "ClientHunts",
@@ -88,7 +105,7 @@ export const projects = [
       "Lead-discovery tool that finds potential clients using Google Places and web search.",
     // TODO: Add tech stack once confirmed (ClientHunts repo not publicly readable).
     stack: [] as string[],
-    image: "/projects/clienthunts-preview.png",
+    image: "/projects/clienthunts-preview.jpg",
     live: "https://clienthunts.vercel.app",
     // Private repo — hide GitHub in UI.
   },
