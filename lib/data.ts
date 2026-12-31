@@ -94,7 +94,7 @@ export const projects = [
   },
   {
     title: "RentNest",
-    description: "Property rental marketplace for browsing and listing rentals.",
+    description: "Property rental marketplace for browsing and listing rentals. Built together with Ikhtiaj Arif.",
     stack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Stripe"],
     image: "/projects/rentnest-preview.jpg",
     live: "https://rent-nest-client-flame.vercel.app",
