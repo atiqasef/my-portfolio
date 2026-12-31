@@ -73,30 +73,26 @@ export default function Contact() {
     setForm((prev) => ({ ...prev, [e.target.name]: e.target.value }));
   };
 
+  const mailtoHref = `mailto:${siteConfig.email}?subject=${encodeURIComponent(
+    form.subject
+  )}&body=${encodeURIComponent(`${form.message}\n\n${form.name}\n${form.email}`)}`;
+
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setStatus("sending");
 
     try {
-      const response = await fetch(
-        `https://formsubmit.co/ajax/${siteConfig.email}`,
-        {
-          method: "POST",
-          headers: {
-            "Content-Type": "application/json",
-            Accept: "application/json",
-          },
-          body: JSON.stringify({
-            name: form.name,
-            email: form.email,
-            subject: form.subject || `Message from ${form.name}`,
-            message: form.message,
-            _replyto: form.email,
-          }),
-        }
-      );
+      const data = new FormData();
+      data.append("access_key", siteConfig.web3formsKey);
+      Object.entries(form).forEach(([key, value]) => data.append(key, value));
 
-      if (!response.ok) throw new Error("Unable to send message");
+      const response = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        headers: { Accept: "application/json" },
+        body: data,
+      });
+      const result = await response.json();
+      if (!response.ok || !result.success) throw new Error("Unable to send message");
 
       setStatus("success");
       setForm({ name: "", email: "", subject: "", message: "" });
@@ -258,8 +254,11 @@ export default function Contact() {
 
               {status === "error" && (
                 <p className="text-red-300 font-mono text-xs text-center" role="alert">
-                  Something went wrong. Please email me directly at{" "}
-                  {siteConfig.email}.
+                  The form didn&apos;t go through.{" "}
+                  <a href={mailtoHref} className="underline underline-offset-4">
+                    Send this message by email instead
+                  </a>
+                  .
                 </p>
               )}
             </form>

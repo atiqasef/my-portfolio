@@ -43,7 +43,7 @@ my-portfolio/
 │   ├── Skills.tsx
 │   ├── Projects.tsx
 │   ├── Services.tsx
-│   ├── Contact.tsx          # FormSubmit.co contact form
+│   ├── Contact.tsx          # Web3Forms contact form
 │   ├── Footer.tsx
 │   ├── FadeUp.tsx
 │   ├── SectionHeader.tsx
@@ -69,8 +69,8 @@ Edit **`lib/data.ts`** — single source of truth for personal info, bio, journe
 - CV: `/public/Atiq-Asef-CV.pdf` (Download CV button links here)
 - Project previews: `/public/projects/`
 
-### 3. Contact form (FormSubmit)
-The contact form posts to [FormSubmit.co](https://formsubmit.co/) using the email in `lib/data.ts`. FormSubmit may require a one-time email confirmation the first time a message is sent.
+### 3. Contact form (Web3Forms)
+The contact form posts to [Web3Forms](https://web3forms.com/). Set your access key as `web3formsKey` in `lib/data.ts`. If sending fails, visitors get a link that opens the same message in their email app.
 
 ## Deploy to Vercel
 

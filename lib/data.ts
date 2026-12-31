@@ -11,6 +11,8 @@ export const siteConfig = {
   linkedin: "https://www.linkedin.com/in/atiqasef",
   github: "https://github.com/atiqasef",
   fiverr: "https://www.fiverr.com/atiqasef",
+  /** Web3Forms access key. Public by design: it only allows sending to the inbox it was created for. */
+  web3formsKey: "",
   cv: "/Atiq-Asef-CV.pdf",
   tagline: "Building fast, scalable, and beautiful web applications.",
   intro:
