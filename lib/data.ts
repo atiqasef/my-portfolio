@@ -12,7 +12,7 @@ export const siteConfig = {
   github: "https://github.com/atiqasef",
   fiverr: "https://www.fiverr.com/atiqasef",
   /** Web3Forms access key. Public by design: it only allows sending to the inbox it was created for. */
-  web3formsKey: "",
+  web3formsKey: "3f539c6b-49e9-4a17-9c68-a5bb5d5a565f",
   cv: "/Atiq-Asef-CV.pdf",
   tagline: "Building fast, scalable, and beautiful web applications.",
   intro:
